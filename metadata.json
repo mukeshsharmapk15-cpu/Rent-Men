@@ -1,0 +1,6 @@
+{
+  "name": "RENT MEN",
+  "description": "Your Trusted Partner for Every Service, Anytime, Anywhere. 24/7 online public help and service booking platform with UPI payments, WhatsApp support, and admin management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
